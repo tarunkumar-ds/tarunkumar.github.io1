@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarun Kumar | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(-45deg,#050008,#12001f,#1a0033,#050008);
+      background-size: 400% 400%;
+      animation: bgMove 20s ease infinite;
+      color: #ffffff;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .glow {
+      text-shadow: 0 0 5px #a855f7, 0 0 15px #a855f7, 0 0 30px #9333ea;
+    }
+
+    .btn-glow {
+      background: transparent;
+      border: 2px solid #a855f7;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s ease;
+      box-shadow: 0 0 15px #9333ea;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-glow:hover {
+      background: #9333ea;
+      box-shadow: 0 0 25px #a855f7, 0 0 50px #9333ea;
+    }
+
+    nav {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(10px);
+      z-index: 100;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #a855f7;
+      text-shadow: 0 0 10px #a855f7;
+    }
+
+    section {
+      padding: 100px 80px;
+    }
+
+    section h2 {
+      font-size: 40px;
+      margin-bottom: 40px;
+      color: #a855f7;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero-name {
+      font-size: 80px;
+      font-weight: 800;
+      background: linear-gradient(90deg,#9333ea,#a855f7,#ec4899);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .project {
+      background: rgba(255,255,255,0.08);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(168, 85, 247, 0.4);
+      transition: 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 60px #a855f7;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: #06000a;
+      border-top: 1px solid rgba(168, 85, 247, 0.3);
+    }
+
+    @media (max-width: 900px) {
+      section { padding: 80px 30px; }
+      .hero-name { font-size: 48px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <h2 class="glow">Portfolio</h2>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="home">
+  <div>
+    <h1 class="hero-name">Tarun Kumar</h1>
+    <p>BCA Data Science | AI & Data Projects</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+
+    <div class="project">
+      <h3>ETL Automation Tool</h3>
+      <p>
+        Built an automated ETL pipeline to extract, transform, and load data efficiently.
+        Focused on data cleaning, transformation logic, and reusable pipeline structure
+        suitable for analytics and reporting workflows.
+      </p>
+      <a href="https://github.com/tarunkumar-ds/etl-automation-tool" target="_blank" class="btn-glow">
+        GitHub Repo
+      </a>
+    </div>
+
+    <div class="project">
+      <h3>Customer Churn Analysis</h3>
+      <p>
+        Performed EDA and machine learning modeling to predict customer churn.
+        Identified key churn drivers using visualization and classification techniques.
+      </p>
+      <a href="https://github.com/tarunkumar-ds/Churn-analysis" target="_blank" class="btn-glow">
+        GitHub Repo
+      </a>
+    </div>
+
+    <div class="project">
+      <h3>Sales Analysis Dashboard</h3>
+      <p>
+        Built an interactive Power BI dashboard to analyze revenue trends,
+        regional performance, and business KPIs.
+      </p>
+      <a href="https://github.com/tarunkumar-ds/Sales-Analysis" target="_blank" class="btn-glow">
+        GitHub Repo
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: <strong>tarunkk.ds@gmail.com</strong></p>
+  <p>GitHub: github.com/tarunkumar-ds</p>
+</section>
+
+<footer>
+  <p>© 2026 Tarun Kumar</p>
+</footer>
+
+</body>
+</html>
